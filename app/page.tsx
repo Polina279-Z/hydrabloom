@@ -1,5 +1,10 @@
-import { HydraHomeScreen } from '@/components/hydra/home-screen'
+import type { Metadata } from 'next'
+import { GreenhouseScreen } from '@/components/hydra/greenhouse/greenhouse-screen'
 
-export default function Page() {
-  return <HydraHomeScreen />
+export const metadata: Metadata = {
+  title: 'Оранжерея — HydraBloom',
+}
+
+export default function GardenPage() {
+  return <GreenhouseScreen />
 }
