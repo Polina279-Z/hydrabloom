@@ -1,10 +1,17 @@
 import type { Metadata } from 'next'
-import { GreenhouseScreen } from '@/components/hydra/greenhouse/greenhouse-screen'
+import { User } from 'lucide-react'
+import { PlaceholderScreen } from '@/components/hydra/placeholder-screen'
 
 export const metadata: Metadata = {
-  title: 'Оранжерея — HydraBloom',
+  title: 'Профиль — HydraBloom',
 }
 
-export default function GardenPage() {
-  return <GreenhouseScreen />
+export default function ProfilePage() {
+  return (
+    <PlaceholderScreen
+      title="Профиль"
+      icon={User}
+      message="Здесь будут ваши настройки, цель на день и подписка."
+    />
+  )
 }
