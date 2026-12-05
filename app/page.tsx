@@ -1,17 +1,17 @@
 import type { Metadata } from 'next'
-import { User } from 'lucide-react'
+import { ShoppingBasket } from 'lucide-react'
 import { PlaceholderScreen } from '@/components/hydra/placeholder-screen'
 
 export const metadata: Metadata = {
-  title: 'Профиль — HydraBloom',
+  title: 'Магазин семян — HydraBloom',
 }
 
-export default function ProfilePage() {
+export default function ShopPage() {
   return (
     <PlaceholderScreen
-      title="Профиль"
-      icon={User}
-      message="Здесь будут ваши настройки, цель на день и подписка."
+      title="Магазин семян"
+      icon={ShoppingBasket}
+      message="Скоро здесь можно будет обменять росинки на новые семена."
     />
   )
 }
